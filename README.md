@@ -42,22 +42,22 @@ These tools provide better syntax highlighting and debugging for HumanScript's c
 
 ---
 
-## 🚀 How to Use
+## 🚀 How to Use (4 Steps)
 
 1.  **Download**: Download the `humanscript beta 0.05.zip` file and extract it to your folder.
 2.  **Setup**: Make sure you have **Python 3.12** or higher installed on your system.
-3.  **Run**: Simply double-click **`run.bat`** or open Command Prompt (CMD) in the project folder and run:
-    `python humanscript_0.05.py ide.human`.
+3.  **Code**: Open `ide.human` with any text editor and write the commands you want to execute.
+4.  **Run**: Double-click **`run.bat`** to see your code in action.
 
 ---
 
 ## 📜 File Structure
 
-* **humanscript_0.05.py**: The core interpreter (the "brain") of the language. It translates your English commands into actions.
-* **ide.human**: Your script file. Open this with any text editor to write your HumanScript code.
+* **humanscript_0.05.py**: The core interpreter (the "brain") of the language.
+* **ide.human**: Your script file where you write your HumanScript code.
 * **run.bat**: The quick-launch file for easy execution.
-* **Error correction instructions.txt**: A guide to help you configure the Python path if the script doesn't run.
-* **humanscript beta 0.05.zip**: A pre-packaged version for easy sharing and quick deployment.
+* **Error correction instructions.txt**: A guide to help fix Python path issues.
+* **humanscript beta 0.05.zip**: A pre-packaged version for quick deployment.
 
 ---
 **Open-source project.**
